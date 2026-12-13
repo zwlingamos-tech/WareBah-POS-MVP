@@ -1,0 +1,6 @@
+{
+  "name": "WareBah",
+  "description": "Lightweight offline-first mobile POS, smart inventory, digital Buku 555 credit ledger, and daily sales audit app for Malaysian kedai runcit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">WareBah</string>
+    <string name="cd_warebah_logo">WareBah logo</string>
+    <string name="cd_scan_barcode">Scan barcode with camera</string>
+    <string name="cd_simulate_scan">Simulate barcode scan</string>
+    <string name="cd_manual_price">Enter manual price</string>
+    <string name="cd_add_product">Add new product</string>
+    <string name="cd_add_customer">Add new customer</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_whatsapp_remind">Send WhatsApp reminder</string>
+    <string name="cd_record_payment">Record credit payment</string>
+    <string name="cd_owner_pin_lock">Owner PIN profit lock</string>
+    <string name="cd_language_toggle">Switch between English and Bahasa Malaysia</string>
+    <string name="cd_plan_badge">Open subscription plan screen</string>
+    <string name="stock_add_item">Add Item</string>
+    <string name="unlock_pro_button">Unlock Pro</string>
+    <string name="cd_edit_customer">Edit customer</string>
+    <string name="edit_customer_title">Edit Customer</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="remove_customer">Remove Customer</string>
+    <string name="remove_customer_confirm_title">Remove Customer?</string>
+    <string name="remove_customer_balance_warning">%1$s still has an unpaid balance of %2$s. Removing them will delete their Buku 555 record and reduce Total Outstanding Credit.</string>
+    <string name="remove_customer_zero_confirm">Remove %1$s from Buku 555? This cannot be undone.</string>
+    <string name="confirm_remove">Remove</string>
+    <string name="remind_short">Remind</string>
+    <string name="pro_badge_short">PRO</string>
+</resources>
